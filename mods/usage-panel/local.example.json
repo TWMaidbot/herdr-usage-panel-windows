@@ -1,0 +1,6 @@
+{
+  "lang": "en",
+  "python": "python",
+  "claudeMonitor": "claude-monitor",
+  "providers": ["claude", "codex", "antigravity"]
+}

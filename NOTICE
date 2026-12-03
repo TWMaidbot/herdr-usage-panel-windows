@@ -1,0 +1,13 @@
+Usage Panel for Herdr (Windows)
+
+mods/usage-panel-tabs/main.js and its win-*.svg icons are derived from the
+"tabs" mod shipped with the Herdr app 0.1.18
+(https://github.com/herdrdev/herdr-app), licensed under the Apache License 2.0.
+Changes: added the Usage button, usage polling and toasts (initUsage, alert,
+pollLocal, pollCodex, usageButton) and "usage" in the per-space panel list.
+
+layouts/usage-panel.json is derived from Herdr's "main" layout 0.1.18.
+
+Claude usage numbers come from claude-monitor
+(https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor, MIT), which is
+installed separately and not included here.
